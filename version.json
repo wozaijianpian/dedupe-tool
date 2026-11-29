@@ -1,10 +1,10 @@
 {
-  "version": "1.9.277",
-  "zip": "https://aka.doubaocdn.com/s/nGLJO1doYj",
-  "sha256": "b15686b286bb4b1d4634d2179105d2c91bf282b64c81d0ed25e57a50c446baf5",
+  "version": "1.9.279",
+  "zip": "https://aka.doubaocdn.com/s/O4yh7Ff9IK",
+  "sha256": "b0b0089b10fd4cc3f43a261c9b08ca3fb13b3dd7ac097d9e60af91e013977fd8",
   "mirrors": [
-    "https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.277/dedupe-tool-update-v1.9.277.zip",
-    "https://gh-proxy.com/https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.277/dedupe-tool-update-v1.9.277.zip"
+    "https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.279/dedupe-tool-update-v1.9.279.zip",
+    "https://gh-proxy.com/https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.279/dedupe-tool-update-v1.9.279.zip"
   ],
-  "note": "no popup windows (window.open -> same window); hide clipped tab text"
+  "note": "verify SetParent; retry as WS_CHILD; else owner-mode borderless window docked to panel"
 }
