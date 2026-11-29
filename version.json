@@ -1,10 +1,10 @@
 {
-  "version": "1.9.266",
-  "zip": "https://aka.doubaocdn.com/s/U9hmSzCS6j",
-  "sha256": "8b8ce1b8ae1790921ac00c70db685168200dd393768fe816df2d0de05027de28",
+  "version": "1.9.267",
+  "zip": "https://aka.doubaocdn.com/s/hVTd9ADU1h",
+  "sha256": "830bd5c70d26dedce8c92fe495cc5d8dbc6764b43090296cf219f569fc1673c5",
   "mirrors": [
-    "https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.266/dedupe-tool-update-v1.9.266.zip",
-    "https://gh-proxy.com/https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.266/dedupe-tool-update-v1.9.266.zip"
+    "https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.267/dedupe-tool-update-v1.9.267.zip",
+    "https://gh-proxy.com/https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.267/dedupe-tool-update-v1.9.267.zip"
   ],
-  "note": "tab6: prepare embedded browser silently, faster covers, explicit scroll range"
+  "note": "all function tabs scrollable (except embedded web tabs)"
 }
