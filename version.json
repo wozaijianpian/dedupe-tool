@@ -1,10 +1,10 @@
 {
-  "version": "1.9.254",
-  "zip": "https://aka.doubaocdn.com/s/xWRfKVo4Mw",
-  "sha256": "3e0be0685ef0bc240c5612ff8a2b18f39ee24255239365635ac48027b61b88b8",
+  "version": "1.9.255",
+  "zip": "https://aka.doubaocdn.com/s/fnEY5vvjpa",
+  "sha256": "7ac7f39687b9594c74ef03f285d2f6064a71c30d9a678d1222ded604c165fbb4",
   "mirrors": [
-    "https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.254/dedupe-tool-update-v1.9.254.zip",
-    "https://gh-proxy.com/https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.254/dedupe-tool-update-v1.9.254.zip"
+    "https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.255/dedupe-tool-update-v1.9.255.zip",
+    "https://gh-proxy.com/https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.255/dedupe-tool-update-v1.9.255.zip"
   ],
-  "note": "web tabs: drop innerWidth scaling (blank page fix); log page state; dy: detect no-data"
+  "note": "web tabs: self screenshot + geometry log + standalone window button"
 }
