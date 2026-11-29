@@ -1,10 +1,10 @@
 {
-  "version": "1.9.265",
-  "zip": "https://aka.doubaocdn.com/s/ZEK7OqwxR4",
-  "sha256": "0a6802dd4eeb5fe5fba0d38e868bd1ad6a7076004c1fdf5b7f238dfd34b27888",
+  "version": "1.9.266",
+  "zip": "https://aka.doubaocdn.com/s/U9hmSzCS6j",
+  "sha256": "8b8ce1b8ae1790921ac00c70db685168200dd393768fe816df2d0de05027de28",
   "mirrors": [
-    "https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.265/dedupe-tool-update-v1.9.265.zip",
-    "https://gh-proxy.com/https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.265/dedupe-tool-update-v1.9.265.zip"
+    "https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.266/dedupe-tool-update-v1.9.266.zip",
+    "https://gh-proxy.com/https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.266/dedupe-tool-update-v1.9.266.zip"
   ],
-  "note": "douyin index: embed its browser inside tab 6, play in-place, no external window"
+  "note": "tab6: prepare embedded browser silently, faster covers, explicit scroll range"
 }
