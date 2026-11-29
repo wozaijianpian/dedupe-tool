@@ -1,10 +1,10 @@
 {
-  "version": "1.9.274",
-  "zip": "https://aka.doubaocdn.com/s/8EzGBPDGv2",
-  "sha256": "47b1c6f794d053ed04b6c47f190e6c7ba24574cb40c2683cc92618a6b8f0ee66",
+  "version": "1.9.276",
+  "zip": "https://aka.doubaocdn.com/s/lK5jo7EDHZ",
+  "sha256": "0abe7f683d70bea6432d3e09a704ea968c7e489b45c4e59b65c344419ada643e",
   "mirrors": [
-    "https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.274/dedupe-tool-update-v1.9.274.zip",
-    "https://gh-proxy.com/https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.274/dedupe-tool-update-v1.9.274.zip"
+    "https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.276/dedupe-tool-update-v1.9.276.zip",
+    "https://gh-proxy.com/https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.276/dedupe-tool-update-v1.9.276.zip"
   ],
-  "note": "never park browser offscreen; kill stale profile procs; enum-window fallback"
+  "note": "tab6 fully native douyin-index page, no click hijack; download is two-step"
 }
