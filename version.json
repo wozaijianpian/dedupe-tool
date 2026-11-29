@@ -1,10 +1,10 @@
 {
-  "version": "1.9.282",
-  "zip": "https://aka.doubaocdn.com/s/z9BA5eeV0r",
-  "sha256": "994caadbf6e017b7a575a0f4dc69ac8ac2c942bbaca937819fd925ab4b6cc174",
+  "version": "1.9.284",
+  "zip": "https://aka.doubaocdn.com/s/g0zok4keUJ",
+  "sha256": "20e41e7e46118709dfde2d4f7946ef1d2e3e66029fabf63343834a4487f5667c",
   "mirrors": [
-    "https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.282/dedupe-tool-update-v1.9.282.zip",
-    "https://gh-proxy.com/https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.282/dedupe-tool-update-v1.9.282.zip"
+    "https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.284/dedupe-tool-update-v1.9.284.zip",
+    "https://gh-proxy.com/https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.284/dedupe-tool-update-v1.9.284.zip"
   ],
-  "note": "stop focus stealing (SW_SHOWNA); hand keyboard focus to embedded page"
+  "note": "nav switches by index (no closure); log every switch to log/nav.txt"
 }
