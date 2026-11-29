@@ -1,10 +1,10 @@
 {
-  "version": "1.9.258",
-  "zip": "https://aka.doubaocdn.com/s/oW0ofv3IH2",
-  "sha256": "973865fc4d30a3a81108ff5d39141d1e6f42bb27e6c381bd00a5e7265dd563d9",
+  "version": "1.9.261",
+  "zip": "https://aka.doubaocdn.com/s/FOYWGIYIO9",
+  "sha256": "0d1ffdd4fcfe244f8b080352557a0f4a777c6862c6ff87cdb5b1bf8adc9084c3",
   "mirrors": [
-    "https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.258/dedupe-tool-update-v1.9.258.zip",
-    "https://gh-proxy.com/https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.258/dedupe-tool-update-v1.9.258.zip"
+    "https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.261/dedupe-tool-update-v1.9.261.zip",
+    "https://gh-proxy.com/https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.261/dedupe-tool-update-v1.9.261.zip"
   ],
-  "note": "douyin index: detect login-required and auto-open browser instead of showing 0 chars"
+  "note": "perf: hide embedded web window when leaving tab, fast one-shot resize, no sleeps on UI thread"
 }
