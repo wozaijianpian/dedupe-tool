@@ -1,10 +1,10 @@
 {
-  "version": "1.9.267",
-  "zip": "https://aka.doubaocdn.com/s/hVTd9ADU1h",
-  "sha256": "830bd5c70d26dedce8c92fe495cc5d8dbc6764b43090296cf219f569fc1673c5",
+  "version": "1.9.269",
+  "zip": "https://aka.doubaocdn.com/s/iWyG2mNe59",
+  "sha256": "3f3a7a3f770198241b8c6452589aa820b9ff7b847058f917df617ae59b14576a",
   "mirrors": [
-    "https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.267/dedupe-tool-update-v1.9.267.zip",
-    "https://gh-proxy.com/https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.267/dedupe-tool-update-v1.9.267.zip"
+    "https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.269/dedupe-tool-update-v1.9.269.zip",
+    "https://gh-proxy.com/https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.269/dedupe-tool-update-v1.9.269.zip"
   ],
-  "note": "all function tabs scrollable (except embedded web tabs)"
+  "note": "remove all home-named vars; status shows running version tag"
 }
