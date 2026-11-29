@@ -1,10 +1,10 @@
 {
-  "version": "1.9.279",
-  "zip": "https://aka.doubaocdn.com/s/O4yh7Ff9IK",
-  "sha256": "b0b0089b10fd4cc3f43a261c9b08ca3fb13b3dd7ac097d9e60af91e013977fd8",
+  "version": "1.9.282",
+  "zip": "https://aka.doubaocdn.com/s/z9BA5eeV0r",
+  "sha256": "994caadbf6e017b7a575a0f4dc69ac8ac2c942bbaca937819fd925ab4b6cc174",
   "mirrors": [
-    "https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.279/dedupe-tool-update-v1.9.279.zip",
-    "https://gh-proxy.com/https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.279/dedupe-tool-update-v1.9.279.zip"
+    "https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.282/dedupe-tool-update-v1.9.282.zip",
+    "https://gh-proxy.com/https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.282/dedupe-tool-update-v1.9.282.zip"
   ],
-  "note": "verify SetParent; retry as WS_CHILD; else owner-mode borderless window docked to panel"
+  "note": "stop focus stealing (SW_SHOWNA); hand keyboard focus to embedded page"
 }
