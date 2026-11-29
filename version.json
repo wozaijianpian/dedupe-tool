@@ -1,10 +1,10 @@
 {
-  "version": "1.9.256",
-  "zip": "https://aka.doubaocdn.com/s/CV0lqdSQcX",
-  "sha256": "1ac189f9d9c785fa3c2d78461ec9825a3f3b9b62d961b5e849a846b3699c48f8",
+  "version": "1.9.258",
+  "zip": "https://aka.doubaocdn.com/s/oW0ofv3IH2",
+  "sha256": "973865fc4d30a3a81108ff5d39141d1e6f42bb27e6c381bd00a5e7265dd563d9",
   "mirrors": [
-    "https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.256/dedupe-tool-update-v1.9.256.zip",
-    "https://gh-proxy.com/https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.256/dedupe-tool-update-v1.9.256.zip"
+    "https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.258/dedupe-tool-update-v1.9.258.zip",
+    "https://gh-proxy.com/https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.258/dedupe-tool-update-v1.9.258.zip"
   ],
-  "note": "web tabs: fullscreen launch + rewritten sizing with logging; dy: no-data fallback to in-page search"
+  "note": "douyin index: detect login-required and auto-open browser instead of showing 0 chars"
 }
