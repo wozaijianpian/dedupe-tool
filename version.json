@@ -1,10 +1,10 @@
 {
-  "version": "1.9.269",
-  "zip": "https://aka.doubaocdn.com/s/iWyG2mNe59",
-  "sha256": "3f3a7a3f770198241b8c6452589aa820b9ff7b847058f917df617ae59b14576a",
+  "version": "1.9.272",
+  "zip": "https://aka.doubaocdn.com/s/QUYDBIxqXi",
+  "sha256": "23d36f058624019a104c9bc9dabe71ba6a5873159288c895f92e3334b13d77fd",
   "mirrors": [
-    "https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.269/dedupe-tool-update-v1.9.269.zip",
-    "https://gh-proxy.com/https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.269/dedupe-tool-update-v1.9.269.zip"
+    "https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.272/dedupe-tool-update-v1.9.272.zip",
+    "https://gh-proxy.com/https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.272/dedupe-tool-update-v1.9.272.zip"
   ],
-  "note": "remove all home-named vars; status shows running version tag"
+  "note": "tab6 = embedded real douyin-index page via same path as tab7/8, plus one-click download"
 }
