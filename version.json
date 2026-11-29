@@ -1,10 +1,10 @@
 {
-  "version": "1.9.261",
-  "zip": "https://aka.doubaocdn.com/s/FOYWGIYIO9",
-  "sha256": "0d1ffdd4fcfe244f8b080352557a0f4a777c6862c6ff87cdb5b1bf8adc9084c3",
+  "version": "1.9.263",
+  "zip": "https://aka.doubaocdn.com/s/xX4wLmMPwF",
+  "sha256": "fed45466f83d08d65a0e4337ab74cd3c387a46fcb75399c02eda22cff541e9c8",
   "mirrors": [
-    "https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.261/dedupe-tool-update-v1.9.261.zip",
-    "https://gh-proxy.com/https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.261/dedupe-tool-update-v1.9.261.zip"
+    "https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.263/dedupe-tool-update-v1.9.263.zip",
+    "https://gh-proxy.com/https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.263/dedupe-tool-update-v1.9.263.zip"
   ],
-  "note": "perf: hide embedded web window when leaving tab, fast one-shot resize, no sleeps on UI thread"
+  "note": "douyin index: search via direct url, in-page cover fetch, wheel scroll, in-app playback"
 }
