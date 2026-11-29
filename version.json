@@ -1,10 +1,10 @@
 {
-  "version": "1.9.255",
-  "zip": "https://aka.doubaocdn.com/s/fnEY5vvjpa",
-  "sha256": "7ac7f39687b9594c74ef03f285d2f6064a71c30d9a678d1222ded604c165fbb4",
+  "version": "1.9.256",
+  "zip": "https://aka.doubaocdn.com/s/CV0lqdSQcX",
+  "sha256": "1ac189f9d9c785fa3c2d78461ec9825a3f3b9b62d961b5e849a846b3699c48f8",
   "mirrors": [
-    "https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.255/dedupe-tool-update-v1.9.255.zip",
-    "https://gh-proxy.com/https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.255/dedupe-tool-update-v1.9.255.zip"
+    "https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.256/dedupe-tool-update-v1.9.256.zip",
+    "https://gh-proxy.com/https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.256/dedupe-tool-update-v1.9.256.zip"
   ],
-  "note": "web tabs: self screenshot + geometry log + standalone window button"
+  "note": "web tabs: fullscreen launch + rewritten sizing with logging; dy: no-data fallback to in-page search"
 }
