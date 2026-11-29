@@ -1,10 +1,10 @@
 {
-  "version": "1.9.284",
-  "zip": "https://aka.doubaocdn.com/s/g0zok4keUJ",
-  "sha256": "20e41e7e46118709dfde2d4f7946ef1d2e3e66029fabf63343834a4487f5667c",
+  "version": "1.9.285",
+  "zip": "https://aka.doubaocdn.com/s/3hYjDqrmUo",
+  "sha256": "ed59c65f7d62f023feb93856fca78c46b7b942b70f56442c240653d8f7d78edd",
   "mirrors": [
-    "https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.284/dedupe-tool-update-v1.9.284.zip",
-    "https://gh-proxy.com/https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.284/dedupe-tool-update-v1.9.284.zip"
+    "https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.285/dedupe-tool-update-v1.9.285.zip",
+    "https://gh-proxy.com/https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.285/dedupe-tool-update-v1.9.285.zip"
   ],
-  "note": "nav switches by index (no closure); log every switch to log/nav.txt"
+  "note": "declare per-monitor DPI awareness (root cause: 200% scaling); auto UI scale"
 }
