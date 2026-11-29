@@ -1,10 +1,10 @@
 {
-  "version": "1.9.276",
-  "zip": "https://aka.doubaocdn.com/s/lK5jo7EDHZ",
-  "sha256": "0abe7f683d70bea6432d3e09a704ea968c7e489b45c4e59b65c344419ada643e",
+  "version": "1.9.277",
+  "zip": "https://aka.doubaocdn.com/s/nGLJO1doYj",
+  "sha256": "b15686b286bb4b1d4634d2179105d2c91bf282b64c81d0ed25e57a50c446baf5",
   "mirrors": [
-    "https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.276/dedupe-tool-update-v1.9.276.zip",
-    "https://gh-proxy.com/https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.276/dedupe-tool-update-v1.9.276.zip"
+    "https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.277/dedupe-tool-update-v1.9.277.zip",
+    "https://gh-proxy.com/https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.277/dedupe-tool-update-v1.9.277.zip"
   ],
-  "note": "tab6 fully native douyin-index page, no click hijack; download is two-step"
+  "note": "no popup windows (window.open -> same window); hide clipped tab text"
 }
