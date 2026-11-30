@@ -1,10 +1,10 @@
 {
-  "version": "1.9.285",
-  "zip": "https://aka.doubaocdn.com/s/3hYjDqrmUo",
-  "sha256": "ed59c65f7d62f023feb93856fca78c46b7b942b70f56442c240653d8f7d78edd",
+  "version": "1.9.322",
+  "zip": "https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.322/dedupe-tool-update-v1.9.322.zip",
+  "sha256": "d6c16878fc101c1846f9cd8516e485e6cd3aba9e32b6780a47d676363e28c5cc",
   "mirrors": [
-    "https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.285/dedupe-tool-update-v1.9.285.zip",
-    "https://gh-proxy.com/https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.285/dedupe-tool-update-v1.9.285.zip"
+    "https://gh-proxy.com/https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.322/dedupe-tool-update-v1.9.322.zip",
+    "https://ghfast.top/https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.322/dedupe-tool-update-v1.9.322.zip"
   ],
-  "note": "declare per-monitor DPI awareness (root cause: 200% scaling); auto UI scale"
+  "note": "1.9.322 拼接内核照搬同类软件全部规则：五段固定顺序、每夹抽1条、封面1帧、单条不超300秒、diff 0.80、序列号不撞、全局加每次运行记忆、导出验片、失败写报告继续，台账12列/run_summary/run_log 全按参考软件字段；单条提速到平均49秒（跳过白跑直拷、去掉多余滤镜链、素材信息并行读取、ffmpeg预热）；新增组合预览/手选拼接、预检查 invalid_clips、卡帧检测 video_issue_report、六档加速自动回退"
 }
