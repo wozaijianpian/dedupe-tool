@@ -1,9 +1,8 @@
 {
-  "version": "1.9.325",
-  "zip": "https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.325/dedupe-tool-update-v1.9.325.zip",
-  "sha256": "8342b517fa1bba3fb53980e2b63315d32d308524d190c11a11c750671d843dd4",
+  "version": "1.9.329",
+  "zip": "https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.329/dedupe-tool-update-v1.9.329.zip",
+  "sha256": "b6b480da1293e18157bc0c3697c580e59b6322eb754b8fb1dbce343b01093c3f",
   "mirrors": [
-    "https://gh-proxy.com/https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.325/dedupe-tool-update-v1.9.325.zip"
-  ],
-  "note": "1.9.325 新增自动清理：更新后首次启动会删掉打包者带过去的浏览器账号缓存、日志与临时目录，只清一次，保留你自己的素材、输出和设置。"
+    "https://gh-proxy.com/https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.329/dedupe-tool-update-v1.9.329.zip"
+  ]
 }
