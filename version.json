@@ -1,9 +1,9 @@
 {
-  "version": "1.9.344",
-  "zip": "https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.344.zip",
-  "sha256": "3324d6299da603e3a7eadb30fef5573e3339d3723d4c1affabb42fcd0bbcc24e",
+  "version": "1.9.346",
+  "zip": "https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.346.zip",
+  "sha256": "06a5955de1cf364c15b50b07359d6b3f765737d29a2fb6ca5ac4e9b38096816f",
   "mirrors": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.344.zip",
-    "https://cdn.jsdelivr.net/gh/wozaijianpian/dedupe-tool@main/dedupe-tool-update-v1.9.344.zip"
-  ]
+    "https://gh-proxy.com/https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.346.zip"
+  ],
+  "note": "改MD5 页照参考软件重做：文件名/所在文件夹/文件大小/原MD5/修改后MD5/状态 六列；添加文件+添加文件夹一次进多夹；备份原文件勾选；绿色「修改MD5」"
 }
