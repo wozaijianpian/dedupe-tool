@@ -1,8 +1,8 @@
 {
-  "version": "1.9.329",
-  "zip": "https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.329/dedupe-tool-update-v1.9.329.zip",
-  "sha256": "b6b480da1293e18157bc0c3697c580e59b6322eb754b8fb1dbce343b01093c3f",
+  "version": "1.9.331",
+  "zip": "https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.331/dedupe-tool-update-v1.9.331.zip",
+  "sha256": "01c2d8cb2dc9c74923307079985715d3a1b56e12bfe892bc5ed08eb1a02c3cee",
   "mirrors": [
-    "https://gh-proxy.com/https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.329/dedupe-tool-update-v1.9.329.zip"
+    "https://gh-proxy.com/https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.331/dedupe-tool-update-v1.9.331.zip"
   ]
 }
