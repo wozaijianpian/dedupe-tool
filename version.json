@@ -3,8 +3,7 @@
   "zip": "https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.324/dedupe-tool-update-v1.9.324.zip",
   "sha256": "7fc62a5916e4ba1a681082aee7a68056c10829c6fdaa80ef1ebda6703ea0824a",
   "mirrors": [
-    "https://gh-proxy.com/https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.324/dedupe-tool-update-v1.9.324.zip",
-    "shturl.cc/UOG3R3TygR2uhsTolpODNSuaSnYcJqkaQNUaSaTyxC2tP94AT64yH9lajXXXUbmafKXj5uBnvZfBlbXX08CjcTBrRVDOolJdMG76XV03kG2Jv9s7"
+    "https://gh-proxy.com/https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.324/dedupe-tool-update-v1.9.324.zip"
   ],
   "note": "1.9.324 拼接页改回同类软件原样：去掉成片大小档位、预计耗时、显卡探测和码率/总量参数，素材一律原片直拷不改码率，只有组内参数不一致才整组转码；重复度 50~95 默认 80；拼接与去重全部走 NVENC（去重自动把 runtime\\ffmpeg_nv 顶到 PATH 最前），ffmpeg 一律 BelowNormal 优先级，边跑边开剪映不卡；窗口可拖小、可最大化，带横竖滚动条"
 }
