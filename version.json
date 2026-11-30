@@ -1,10 +1,10 @@
 {
-  "version": "1.9.322",
-  "zip": "https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.322/dedupe-tool-update-v1.9.322.zip",
-  "sha256": "d6c16878fc101c1846f9cd8516e485e6cd3aba9e32b6780a47d676363e28c5cc",
+  "version": "1.9.324",
+  "zip": "https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.324/dedupe-tool-update-v1.9.324.zip",
+  "sha256": "7fc62a5916e4ba1a681082aee7a68056c10829c6fdaa80ef1ebda6703ea0824a",
   "mirrors": [
-    "https://gh-proxy.com/https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.322/dedupe-tool-update-v1.9.322.zip",
-    "https://ghfast.top/https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.322/dedupe-tool-update-v1.9.322.zip"
+    "https://gh-proxy.com/https://github.com/wozaijianpian/dedupe-tool/releases/download/v1.9.324/dedupe-tool-update-v1.9.324.zip",
+    "shturl.cc/3tihuUcluvvd5EPwfOlQXUQQrCeJS3umFhzBUSzPTgraxJ8IPvMSoYh4Hlqasp25I4UpFHiWvSW1TQnoUschRk8uw9JkAfXOsp7wAojQDqeuIB9P"
   ],
-  "note": "1.9.322 拼接内核照搬同类软件全部规则：五段固定顺序、每夹抽1条、封面1帧、单条不超300秒、diff 0.80、序列号不撞、全局加每次运行记忆、导出验片、失败写报告继续，台账12列/run_summary/run_log 全按参考软件字段；单条提速到平均49秒（跳过白跑直拷、去掉多余滤镜链、素材信息并行读取、ffmpeg预热）；新增组合预览/手选拼接、预检查 invalid_clips、卡帧检测 video_issue_report、六档加速自动回退"
+  "note": "1.9.324 拼接页改回同类软件原样：去掉成片大小档位、预计耗时、显卡探测和码率/总量参数，素材一律原片直拷不改码率，只有组内参数不一致才整组转码；重复度 50~95 默认 80；拼接与去重全部走 NVENC（去重自动把 runtime\\ffmpeg_nv 顶到 PATH 最前），ffmpeg 一律 BelowNormal 优先级，边跑边开剪映不卡；窗口可拖小、可最大化，带横竖滚动条"
 }
