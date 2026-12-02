@@ -1,9 +1,9 @@
 {
-  "version": "1.9.346",
-  "zip": "https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.346.zip",
-  "sha256": "06a5955de1cf364c15b50b07359d6b3f765737d29a2fb6ca5ac4e9b38096816f",
+  "version": "1.9.355",
+  "zip": "https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.355.zip",
+  "sha256": "d39ea5f4b28edcf921e4707d8cf45ecd6b2afed8c8c536349a41d51561448064",
   "mirrors": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.346.zip"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.355.zip"
   ],
-  "note": "改MD5 页照参考软件重做：文件名/所在文件夹/文件大小/原MD5/修改后MD5/状态 六列；添加文件+添加文件夹一次进多夹；备份原文件勾选；绿色「修改MD5」"
+  "note": "开机圣旨动画改横版：盘龙柱、传国玉玺、开机音效；体检标签分类、对账表产能列、失败重跑带参清单、备份附带报告、占用预估实测码率、连跑分段总览、清单一键打开目录"
 }
