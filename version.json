@@ -1,9 +1,9 @@
 {
-  "version": "1.9.357",
-  "zip": "https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.357.zip",
-  "sha256": "75A349D395BD22A98D3ECB84D82C4A3F29318115E367B08497B61378D1B9C27C",
+  "version": "1.9.358",
+  "zip": "https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.358.zip",
+  "sha256": "44B8F659EF96DA25514099FD1F0CD813A48FF9D801545672E140EA0E844143C1",
   "mirrors": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.357.zip"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.358.zip"
   ],
-  "note": "开机动画浮窗加 6.5 秒硬超时兜底；开机音效默认静音；原片缓存默认隔天清理，可选保留 3 天/7 天"
+  "note": "提速：MD5定格检测复用已抽帧减少重复抽进程、三页并发接本机硬编路数、贴纸去重补硬编；片头1/2/3帧静帧封面卡自动跳过不重复加；排队与跨功能连续相冲时强制保本功能排队；拼接输出目录同素材目录拦停；主流程接入越界写入守卫，只动指定文件夹"
 }
