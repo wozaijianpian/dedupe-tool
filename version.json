@@ -1,9 +1,9 @@
 {
-  "version": "1.9.361",
-  "zip": "https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.361.zip",
-  "sha256": "448A8705A822306DF41F4F35E6E42B829831B3C1CF6316ACC510AD5211817AD4",
+  "version": "1.9.362",
+  "zip": "https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.362.zip",
+  "sha256": "0DDF135822D1E33AAB76864F1BBA5BF90F55577E77FBC40F8C98F039412B0D9E",
   "mirrors": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.361.zip"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.362.zip"
   ],
-  "note": "使用说明按当前界面重拍 11 张示意图并补全新功能说明；修复设置页维护卡片副说明被标题压住、底部注释被复选框行压住的遮挡，卡片加高、内部控件重排并顺移后续卡片；参数预设帮助口径调整为：预设含封面图片目录，其余素材目录不存"
+  "note": "加封面环节去掉片头封面画面检测，不再因开头画面像封面卡而误判跳过；片头封面检测仅保留在去重环节；同步更新使用说明文案"
 }
