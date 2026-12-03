@@ -1,9 +1,9 @@
 {
-  "version": "1.9.362",
-  "zip": "https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.362.zip",
-  "sha256": "0DDF135822D1E33AAB76864F1BBA5BF90F55577E77FBC40F8C98F039412B0D9E",
+  "version": "1.9.363",
+  "zip": "https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.363.zip",
+  "sha256": "6097F05469C633A8F4E7D586DB0FA0F106EF87ECFBD5D61FA858CDBFD936AEA7",
   "mirrors": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.362.zip"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.363.zip"
   ],
-  "note": "加封面环节去掉片头封面画面检测，不再因开头画面像封面卡而误判跳过；片头封面检测仅保留在去重环节；同步更新使用说明文案"
+  "note": "开机动画调整：卷轴杆与卷纸按同一条进度同步展开；卷纸随下金边缩短；上下金边统一金色质感；弱化卷面四周外轮廓"
 }
