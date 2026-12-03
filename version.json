@@ -1,9 +1,9 @@
 {
-  "version": "1.9.355",
-  "zip": "https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.355.zip",
-  "sha256": "d39ea5f4b28edcf921e4707d8cf45ecd6b2afed8c8c536349a41d51561448064",
+  "version": "1.9.357",
+  "zip": "https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.357.zip",
+  "sha256": "75A349D395BD22A98D3ECB84D82C4A3F29318115E367B08497B61378D1B9C27C",
   "mirrors": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.355.zip"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.357.zip"
   ],
-  "note": "开机圣旨动画改横版：盘龙柱、传国玉玺、开机音效；体检标签分类、对账表产能列、失败重跑带参清单、备份附带报告、占用预估实测码率、连跑分段总览、清单一键打开目录"
+  "note": "开机动画浮窗加 6.5 秒硬超时兜底；开机音效默认静音；原片缓存默认隔天清理，可选保留 3 天/7 天"
 }
