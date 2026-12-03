@@ -1,9 +1,9 @@
 {
-  "version": "1.9.358",
-  "zip": "https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.358.zip",
-  "sha256": "44B8F659EF96DA25514099FD1F0CD813A48FF9D801545672E140EA0E844143C1",
+  "version": "1.9.361",
+  "zip": "https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.361.zip",
+  "sha256": "448A8705A822306DF41F4F35E6E42B829831B3C1CF6316ACC510AD5211817AD4",
   "mirrors": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.358.zip"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.361.zip"
   ],
-  "note": "提速：MD5定格检测复用已抽帧减少重复抽进程、三页并发接本机硬编路数、贴纸去重补硬编；片头1/2/3帧静帧封面卡自动跳过不重复加；排队与跨功能连续相冲时强制保本功能排队；拼接输出目录同素材目录拦停；主流程接入越界写入守卫，只动指定文件夹"
+  "note": "使用说明按当前界面重拍 11 张示意图并补全新功能说明；修复设置页维护卡片副说明被标题压住、底部注释被复选框行压住的遮挡，卡片加高、内部控件重排并顺移后续卡片；参数预设帮助口径调整为：预设含封面图片目录，其余素材目录不存"
 }
