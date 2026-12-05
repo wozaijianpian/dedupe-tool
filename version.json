@@ -1,9 +1,9 @@
 {
-  "version": "1.9.364",
-  "zip": "https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.364.zip",
-  "sha256": "A57251646F74C5DCB1B2299B265927FCDBFAD9C3C40B90E459AC6F2317B94960",
+  "version": "1.9.366",
+  "zip": "https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.366.zip",
+  "sha256": "B4650EF03A0B405BDEDB1F2991A7E4981AFAA8EF30386EAA42B171F0E238F4DB",
   "mirrors": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.364.zip"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.366.zip"
   ],
-  "note": "去重方向守卫收紧：帧对不齐时不判方向、翻转需高相关且多帧一致才拦截，避免对称带货画面被误判镜像；修复失败返工清单只写表头、条目丢失的问题"
+  "note": "修复封面页连续性排队开关被工具按钮遮挡；MD5 页清单高度收回、按钮不再压清单；去重页红线提示两行排布不挡清单"
 }
