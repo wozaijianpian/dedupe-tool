@@ -1,9 +1,9 @@
 {
-  "version": "1.9.366",
-  "zip": "https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.366.zip",
-  "sha256": "B4650EF03A0B405BDEDB1F2991A7E4981AFAA8EF30386EAA42B171F0E238F4DB",
+  "version": "1.9.367",
+  "zip": "https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.367.zip",
+  "sha256": "5A7556C7780342EC9F3AF592C9A027AAA549FF27A52D38BBE11AECF33700ED51",
   "mirrors": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.366.zip"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.367.zip"
   ],
-  "note": "修复封面页连续性排队开关被工具按钮遮挡；MD5 页清单高度收回、按钮不再压清单；去重页红线提示两行排布不挡清单"
+  "note": "格式转换、添加贴纸页下半新增处理清单，逐条显示素材状态与进度；加封面、改MD5右栏说明自适应高度，末条不再被裁切；修复清单压住按钮行、提示字压住清单列头等遮挡"
 }
