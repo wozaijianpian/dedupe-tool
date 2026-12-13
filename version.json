@@ -1,9 +1,6 @@
 {
-  "version": "1.9.374",
-  "zip": "https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.374.zip",
-  "sha256": "DC8A53399CAECD4B4213452C4EBDEE5168AA45CF31D9AE02CD2D1762649F1C35",
-  "mirrors": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.374.zip"
-  ],
-  "note": "12 款小助手图片全部用专业抠图重新去背，真透明、边缘干净；左下角本体不再有白色方块底"
+  "version": "1.9.381",
+  "zip": "dedupe-tool-update-v1.9.381.zip",
+  "sha256": "744f0bf4eec6274f0ecd638cf480753b42c49996f0e0f41a4344dab14bbc2a9e",
+  "note": "移除小助手（桌宠）功能"
 }
