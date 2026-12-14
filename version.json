@@ -1,6 +1,6 @@
 {
-  "version": "1.9.381",
-  "zip": "dedupe-tool-update-v1.9.381.zip",
-  "sha256": "744f0bf4eec6274f0ecd638cf480753b42c49996f0e0f41a4344dab14bbc2a9e",
-  "note": "移除小助手（桌宠）功能"
+  "version": "1.9.386",
+  "zip": "dedupe-tool-update-v1.9.386.zip",
+  "sha256": "1cc99c8a67f4bcf2ee3212e333e823d592eb7dcd141fecb9fbc806f5c413e2f7",
+  "note": "修复排队/连续性展开后目录行按钮压住右侧规则提醒；规则11条完整可见、按钮文字不被切"
 }
