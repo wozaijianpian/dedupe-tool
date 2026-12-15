@@ -1,6 +1,9 @@
 {
-  "version": "1.9.386",
-  "zip": "dedupe-tool-update-v1.9.386.zip",
-  "sha256": "1cc99c8a67f4bcf2ee3212e333e823d592eb7dcd141fecb9fbc806f5c413e2f7",
-  "note": "修复排队/连续性展开后目录行按钮压住右侧规则提醒；规则11条完整可见、按钮文字不被切"
+  "version": "1.9.387",
+  "zip": "https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.387.zip",
+  "sha256": "87902a3b4fbd1411315d9cf689fea82251d8d700db176c9d62e62cb6567f62be",
+  "mirrors": [
+    "https://gh-proxy.com/https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.387.zip"
+  ],
+  "note": "修复加封面后部分高速率成片丢失声音：补齐封面段静音轨时长并校验音轨，避免拼接后成片无声"
 }
