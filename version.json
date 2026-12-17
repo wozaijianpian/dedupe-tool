@@ -1,9 +1,9 @@
 {
-  "version": "1.9.388",
-  "zip": "https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.388.zip",
-  "sha256": "35fa83e9cfb5abff2776d6f7b0b310cdb01c13b65028b35e589443b00c4b497f",
+  "version": "1.9.389",
+  "zip": "https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.389.zip",
+  "sha256": "5d12db783e5c622da24f69ba7758647da3098cdd2e22dfbb0b5496b4188876de",
   "mirrors": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.388.zip"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.389.zip"
   ],
-  "note": "修复去重成片丢失开头封面帧：帧率重采样提前到变速之前，避免时间轴压缩后首帧被滤镜丢掉"
+  "note": "去重自适应并发与内存兜底：内存吃紧自动收并发、缓过来逐步放回；显卡不可用回落软编自动降档；内存/页面文件不足不再崩整批；启动行标注编码器类型"
 }
