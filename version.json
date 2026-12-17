@@ -1,9 +1,9 @@
 {
-  "version": "1.9.387",
-  "zip": "https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.387.zip",
-  "sha256": "87902a3b4fbd1411315d9cf689fea82251d8d700db176c9d62e62cb6567f62be",
+  "version": "1.9.388",
+  "zip": "https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.388.zip",
+  "sha256": "35fa83e9cfb5abff2776d6f7b0b310cdb01c13b65028b35e589443b00c4b497f",
   "mirrors": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.387.zip"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/wozaijianpian/dedupe-tool/main/dedupe-tool-update-v1.9.388.zip"
   ],
-  "note": "修复加封面后部分高速率成片丢失声音：补齐封面段静音轨时长并校验音轨，避免拼接后成片无声"
+  "note": "修复去重成片丢失开头封面帧：帧率重采样提前到变速之前，避免时间轴压缩后首帧被滤镜丢掉"
 }
